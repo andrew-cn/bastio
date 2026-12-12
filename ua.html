@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bastio: перевірка безпеки сайтів</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0F1412}
+a{color:#8FE3B0;text-decoration:none}a:hover{color:#C4F2D5}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="background: #0F1412; color: #EEF1EC; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
+<a href="#top" style="display: flex; gap: 10px; align-items: center; color: #EEF1EC; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 1px">
+<svg width="26" height="30" viewBox="0 0 26 30" aria-hidden="true"><path d="M13 1 L25 6 V14 C25 22 19.5 27 13 29 C6.5 27 1 22 1 14 V6 Z" fill="none" stroke="#8FE3B0" stroke-width="2.2"/><path d="M8 15 L12 19 L19 11" fill="none" stroke="#8FE3B0" stroke-width="2.2"/></svg>BASTIO</a>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; font-size: 15px">
+<a href="#checks" style="color: #B7C0B9">Що перевіряю</a>
+<a href="#pricing" style="color: #B7C0B9">Ціни</a>
+<a href="#faq" style="color: #B7C0B9">Питання</a>
+<a href="index.html" style="color: #B7C0B9; font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #34403A; padding: 4px 10px; border-radius: 6px">UA / EN</a>
+<a href="https://t.me/levi7ivel4" style="background: #8FE3B0; color: #0F1412; font-weight: 600; padding: 10px 18px; border-radius: 8px; min-height: 44px; box-sizing: border-box; display: flex; align-items: center">Написати в Telegram</a>
+</div>
+</div>
+
+<div id="top" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FE3B0; letter-spacing: 1px">ПЕРЕВІРКА БЕЗПЕКИ САЙТІВ ДЛЯ МАЛОГО БІЗНЕСУ</div>
+<h1 style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 5.4vw, 68px); line-height: 1.05; margin: 18px 0 22px; letter-spacing: -1.5px; text-wrap: balance">Знайдіть діри у своєму сайті раніше за зловмисників.</h1>
+<p style="margin: 0 0 32px; font-size: 19px; color: #B7C0B9; max-width: 560px; text-wrap: pretty">Я перевіряю сайт на помилки, які зловмисники шукають першими: відкриті файли, слабке шифрування, відсутній захист, пошту, яку можна підробити. Ви отримаєте зрозумілий звіт з оцінкою та точними інструкціями, які розробник виконає того ж дня.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="https://t.me/levi7ivel4" style="background: #8FE3B0; color: #0F1412; font-weight: 600; padding: 14px 26px; border-radius: 10px; font-size: 17px">Замовити перевірку</a>
+<a href="#checks" style="color: #EEF1EC; border: 1px solid #34403A; padding: 14px 26px; border-radius: 10px; font-size: 17px">Що входить</a>
+</div>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; color: #9BA59E">
+<span>Звіт за 48 годин</span><span>Сайт працює як завжди</span><span>Лише з письмового дозволу</span>
+</div>
+</div>
+
+<div style="flex: 1 1 420px; min-width: 0; background: #161D1A; border: 1px solid #2A342F; border-radius: 16px; padding: 28px; font-family: 'JetBrains Mono', monospace; font-size: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center; color: #9BA59E; font-size: 12px; letter-spacing: 1px"><span>ПРИКЛАД ЗВІТУ</span><span>shop.example</span></div>
+<div style="display: flex; gap: 20px; align-items: center; margin: 22px 0 24px">
+<div style="width: 76px; height: 76px; border-radius: 50%; background: #E8A23B; color: #0F1412; display: grid; place-items: center; font-family: 'Space Grotesk', sans-serif; font-size: 38px; font-weight: 700">C</div>
+<div><div style="color: #9BA59E; font-size: 12px">ОЦІНКА БЕЗПЕКИ</div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; color: #EEF1EC">58 / 100</div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; gap: 12px; padding: 10px 12px; background: #1E2622; border-radius: 8px"><span style="color: #FF8A80; font-weight: 600; min-width: 84px">ВИСОКИЙ</span><span style="color: #EEF1EC">Файл /.env відкритий</span></div>
+<div style="display: flex; gap: 12px; padding: 10px 12px; background: #1E2622; border-radius: 8px"><span style="color: #F2B866; font-weight: 600; min-width: 84px">СЕРЕДНІЙ</span><span style="color: #EEF1EC">Немає DMARC: пошту можна підробити</span></div>
+<div style="display: flex; gap: 12px; padding: 10px 12px; background: #1E2622; border-radius: 8px"><span style="color: #F2B866; font-weight: 600; min-width: 84px">СЕРЕДНІЙ</span><span style="color: #EEF1EC">Сесійний cookie не захищений</span></div>
+<div style="display: flex; gap: 12px; padding: 10px 12px; background: #1E2622; border-radius: 8px"><span style="color: #7FB8EB; font-weight: 600; min-width: 84px">НИЗЬКИЙ</span><span style="color: #EEF1EC">Видно версію WordPress</span></div>
+</div>
+<div style="margin-top: 18px; color: #9BA59E; font-size: 12px">Для кожної проблеми пояснено, що вона означає і як її виправити</div>
+</div>
+</div>
+
+<div id="checks" style="background: #131A17; border-top: 1px solid #222B27; border-bottom: 1px solid #222B27">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FE3B0; letter-spacing: 1px">ЩО Я ПЕРЕВІРЯЮ</div>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; margin: 14px 0 48px; max-width: 760px">Що саме я перевіряю.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
+<div style="background: #0F1412; border: 1px solid #2A342F; border-radius: 14px; padding: 26px"><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; margin: 0 0 10px">Відкриті файли</h3><p style="margin: 0; color: #B7C0B9">Публічні .env і конфігураційні файли, відкриті папки .git, дампи баз даних і бекапи, з яких витягують паролі та код.</p></div>
+<div style="background: #0F1412; border: 1px solid #2A342F; border-radius: 14px; padding: 26px"><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; margin: 0 0 10px">Шифрування</h3><p style="margin: 0; color: #B7C0B9">HTTPS на всьому сайті, дійсність і термін сертифіката, застарілі версії TLS, перенаправлення з незахищеної версії.</p></div>
+<div style="background: #0F1412; border: 1px solid #2A342F; border-radius: 14px; padding: 26px"><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; margin: 0 0 10px">Захист у браузері</h3><p style="margin: 0; color: #B7C0B9">Заголовки безпеки, що блокують клікджекінг і впровадження скриптів: HSTS, Content-Security-Policy, X-Frame-Options та інші.</p></div>
+<div style="background: #0F1412; border: 1px solid #2A342F; border-radius: 14px; padding: 26px"><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; margin: 0 0 10px">Входи та cookie</h3><p style="margin: 0; color: #B7C0B9">Відкриті адмін-панелі, сесійні cookie, які можна викрасти, і налаштування, що дозволяють чужим сайтам читати дані ваших користувачів.</p></div>
+<div style="background: #0F1412; border: 1px solid #2A342F; border-radius: 14px; padding: 26px"><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; margin: 0 0 10px">Фальшиві листи від вашого імені</h3><p style="margin: 0; color: #B7C0B9">Записи SPF і DMARC. Без них будь-хто може надсилати рахунки та фішинг, ніби від вас.</p></div>
+<div style="background: #0F1412; border: 1px solid #2A342F; border-radius: 14px; padding: 26px"><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; margin: 0 0 10px">Застаріле ПЗ</h3><p style="margin: 0; color: #B7C0B9">Видимі версії сервера, PHP і CMS, які підказують ботам, які саме відомі вразливості пробувати.</p></div>
+</div>
+</div>
+</div>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FE3B0; letter-spacing: 1px">ЯК ЦЕ ПРАЦЮЄ</div>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; margin: 14px 0 48px">Чотири кроки, приблизно два дні.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px">
+<div><div style="font-family: 'JetBrains Mono', monospace; color: #8FE3B0; font-size: 15px">01</div><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; margin: 8px 0">Надішліть адресу</h3><p style="margin: 0; color: #B7C0B9">Напишіть мені в Telegram адресу сайту і коротко, що він робить.</p></div>
+<div><div style="font-family: 'JetBrains Mono', monospace; color: #8FE3B0; font-size: 15px">02</div><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; margin: 8px 0">Підпишіть дозвіл</h3><p style="margin: 0; color: #B7C0B9">Угода на одну сторінку: що саме і коли я перевіряю. Без неї робота не починається.</p></div>
+<div><div style="font-family: 'JetBrains Mono', monospace; color: #8FE3B0; font-size: 15px">03</div><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; margin: 8px 0">Я проводжу перевірку</h3><p style="margin: 0; color: #B7C0B9">Я надсилаю лише звичайні запити в темпі звичайного відвідувача, тому сайт працює як завжди.</p></div>
+<div><div style="font-family: 'JetBrains Mono', monospace; color: #8FE3B0; font-size: 15px">04</div><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; margin: 8px 0">Отримайте звіт</h3><p style="margin: 0; color: #B7C0B9">PDF з оцінкою, усіма проблемами за рівнем ризику і точними виправленнями. Потім безкоштовна повторна перевірка.</p></div>
+</div>
+</div>
+
+<div id="pricing" style="background: #EEF1EC; color: #0F1412">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #1F6B45; letter-spacing: 1px">ЦІНИ</div>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; margin: 14px 0 48px">Ціну ми погоджуємо до початку роботи.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px; align-items: stretch">
+<div style="background: #FFFFFF; border: 1px solid #D5DBD5; border-radius: 16px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin: 0">Швидка перевірка</h3>
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; line-height: 1">1 200 ₴</div>
+<p style="margin: 0; color: #46524B">Для сайту малого бізнесу, який ще ніколи не перевіряли.</p>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #2A332E"><span>✓ Повна автоматична перевірка</span><span>✓ Звіт з оцінкою та виправленнями</span><span>✓ Готово протягом 48 годин</span></div>
+<a href="https://t.me/levi7ivel4" style="margin-top: auto; text-align: center; border: 1.5px solid #0F1412; color: #0F1412; font-weight: 600; padding: 12px; border-radius: 10px">Замовити швидку перевірку</a>
+</div>
+<div style="background: #0F1412; color: #EEF1EC; border-radius: 16px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center"><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin: 0">Повний аудит</h3><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; background: #8FE3B0; color: #0F1412; padding: 3px 8px; border-radius: 5px">РЕКОМЕНДУЮ</span></div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; line-height: 1">4 000 ₴</div>
+<p style="margin: 0; color: #B7C0B9">Для магазинів і сайтів з входом, оплатою або даними клієнтів.</p>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px"><span>✓ Усе зі швидкої перевірки</span><span>✓ Ручний огляд форм, входу та плагінів CMS</span><span>✓ План виправлень за пріоритетом</span><span>✓ 30-хвилинний дзвінок з поясненнями</span><span>✓ Повторна перевірка після виправлень</span></div>
+<a href="https://t.me/levi7ivel4" style="margin-top: auto; text-align: center; background: #8FE3B0; color: #0F1412; font-weight: 600; padding: 12px; border-radius: 10px">Замовити повний аудит</a>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D5DBD5; border-radius: 16px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin: 0">Щомісячний нагляд</h3>
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; line-height: 1">600 ₴<span style="font-size: 18px; font-weight: 500">/міс</span></div>
+<p style="margin: 0; color: #46524B">Для власників, які хочуть дізнаватися про проблеми заздалегідь.</p>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #2A332E"><span>✓ Перевірка щомісяця</span><span>✓ Попередження до закінчення сертифіката</span><span>✓ Короткий звіт про зміни</span></div>
+<a href="https://t.me/levi7ivel4" style="margin-top: auto; text-align: center; border: 1.5px solid #0F1412; color: #0F1412; font-weight: 600; padding: 12px; border-radius: 10px">Підключити нагляд</a>
+</div>
+</div>
+</div>
+</div>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 380px; min-width: 0">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FE3B0; letter-spacing: 1px">ПРО МЕНЕ</div>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.15; margin: 14px 0 18px">Хто перевірятиме ваш сайт</h2>
+<p style="margin: 0 0 14px; color: #B7C0B9">Я Андрій, студент випускного курсу спеціальності «Кібербезпека» з Харкова. Ви спілкуєтеся саме з тим, хто перевіряє сайт і пише звіт.</p>
+<p style="margin: 0; color: #B7C0B9">Результати конфіденційні: звіт отримує лише той, хто підписав дозвіл.</p>
+</div>
+<div id="faq" style="flex: 1.4 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<div><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; margin: 0 0 6px">Це законно?</h3><p style="margin: 0; color: #B7C0B9">Так, бо ви власник сайту і спочатку підписуєте письмовий дозвіл. Без нього я не перевіряю жоден сайт.</p></div>
+<div><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; margin: 0 0 6px">Сайт не сповільниться і не зламається?</h3><p style="margin: 0; color: #B7C0B9">Ні. Перевірка робить приблизно стільки ж запитів, скільки кілька відвідувачів, що гортають сторінки.</p></div>
+<div><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; margin: 0 0 6px">Ви й виправляєте проблеми?</h3><p style="margin: 0; color: #B7C0B9">Звіт точно пояснює розробнику, що змінити. Якщо розробника немає, запитайте окрему ціну на виправлення.</p></div>
+<div><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; margin: 0 0 6px">Що потрібно від мене?</h3><p style="margin: 0; color: #B7C0B9">Лише адреса сайту і підписаний дозвіл. Жодних паролів і доступу до хостингу.</p></div>
+</div>
+</div>
+
+<div style="border-top: 1px solid #222B27">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between">
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.1; margin: 0; max-width: 640px">Надішліть адресу сайту і отримайте звіт за два дні.</h2>
+<a href="https://t.me/levi7ivel4" style="background: #8FE3B0; color: #0F1412; font-weight: 600; padding: 16px 30px; border-radius: 10px; font-size: 18px">Написати @levi7ivel4</a>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 36px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; font-size: 14px; color: #9BA59E">
+<span>Bastio · Перевірка безпеки сайтів</span><span>Telegram: @levi7ivel4</span>
+</div>
+</div>
+
+</div>
+</body>
+</html>
